@@ -4,7 +4,7 @@ Yggdra Unison: Seiken Buyuuden - English translation patch
 Unofficial fan translation of Yggdra Unison: Seiken Buyuuden
 (ユグドラ・ユニゾン 聖剣武勇伝; Nintendo DS, Sting, 2009).
 Project page, source and bug reports:
-https://github.com/minhnhattonthat/yggdra-unison-seiken-buyuuden-en
+https://github.com/mtlgames/yggdra-unison-seiken-buyuuden-en
 
 This zip holds only the patch and this README. It contains no game data.
 Do not ask for or share patched ROMs.

@@ -10,6 +10,15 @@ no game data you can play; you need your own dump of the Japanese game.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-prologue.png" alt="Prologue" width="24%">
+  <img src="docs/screenshots/02-card-select.png" alt="Card select" width="24%">
+  <img src="docs/screenshots/03-battle.png" alt="Battle" width="24%">
+  <img src="docs/screenshots/04-targets.png" alt="Choose target" width="24%">
+</p>
+
 ## Translation status
 
 | Part | Status |
@@ -45,7 +54,7 @@ inside the tutorial's illustration shots stay Japanese (illegible at that size i
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/yggdra-unison-seiken-buyuuden-en
+git clone https://github.com/mtlgames/yggdra-unison-seiken-buyuuden-en
 cd yggdra-unison-seiken-buyuuden-en
 # copy your dump to: rom/yggdra.nds  (No-Intro "Yggdra Unison - Seiken Buyuuden (Japan).nds")
 #   (33554432 bytes, CRC32 B077FF01, MD5 63270f61c87f5f558f7ac3e63e495956,
